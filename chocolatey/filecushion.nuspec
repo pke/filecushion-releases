@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>filecushion</id>
+    <version>1.7.0</version>
+    <title>FileCushion</title>
+    <authors>dudesoft</authors>
+    <owners>dudesoft</owners>
+    <projectUrl>https://filecushion.app/windows/</projectUrl>
+    <packageSourceUrl>https://github.com/pke/filecushion-releases/tree/main/chocolatey</packageSourceUrl>
+    <iconUrl>https://filecushion.app/img/icon-256.png</iconUrl>
+    <copyright>© 2026 dudesoft</copyright>
+    <licenseUrl>https://filecushion.app/windows/#price</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://filecushion.app/support/</docsUrl>
+    <tags>filecushion disk-usage disk-space treemap storage analyzer cleanup ntfs freeware</tags>
+    <summary>See what fills your drive: disk usage as a cushion treemap, a whole drive scanned in seconds.</summary>
+    <description><![CDATA[FileCushion shows what takes up the space on your drives. Every file becomes a shaded cushion, sized by its bytes, and every folder a group of cushions, so big folders and forgotten downloads stand out at once.
+
+- With administrator rights, the Fast scan reads the NTFS file table directly: a whole system drive in seconds.
+- Filter by name, file type, category or minimum size while you type.
+- Logical size or the space a file really takes on the drive (compressed, sparse, CompactOS and OneDrive online-only files).
+- Export any scan as a WizTree-format CSV, from the window or the command line.
+- Group Policy: limit the folders that may be scanned, pin settings, deploy licence keys.
+
+Free for personal use. Native builds for x64 and ARM64; the package picks the one for this PC.
+
+Updates come through Chocolatey (`choco upgrade filecushion`): this install does not update itself.
+]]></description>
+    <releaseNotes>https://filecushion.app/en/news/#windows-1.7.0</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
